@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/x-icon" href="https://placehold.co/32x32?text=ico" />
+    <title>Grabpflege</title>
+  </head>
+
+  <body>
+    <!-- Navigation -->
+    <header id="header">
+      <a href="#home" class="logo">
+        <img src="https://placehold.co/100x100?text=Logo" alt="Grabpflege Logo" />
+        <h2>Grabpflege</h2>
+      </a>
+
+      <button class="menu-toggle" aria-label="Menü öffnen" aria-expanded="false" aria-controls="main-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="main-nav">
+        <a href="#home">Home</a>
+        <a href="#services">Leistungen</a>
+        <a href="#about">Über uns</a>
+        <a href="#gallery">Referenzen</a>
+        <a href="#contact">Kontakt</a>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <h1>Würdevolle Grabpflege für Sie</h1>
+
+        <p>Vertrauensvolle Pflege und Reinigung von Gräbern mit Fachkenntnis und Respekt.</p>
+
+        <a href="#services" class="button">Unsere Leistungen</a>
+      </div>
+
+      <div class="hero-image">
+        <img src="https://placehold.co/700x450" alt="Gepflegte Grabstätte mit Blumen" />
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+      <h2>Unsere Leistungen</h2>
+
+      <p>Individuelle Pflege für unterschiedliche Bedürfnisse und Grabstätten.</p>
+
+      <div class="service-container">
+        <div class="service">
+          <img src="https://placehold.co/350x220" alt="Blumen auf einem Grab" />
+          <h3>Blumen und Bepflanzung</h3>
+          <p>Saisonale Blumen, neue Pflanzen und eine liebevolle Gestaltung der Grabfläche.</p>
+        </div>
+
+        <div class="service">
+          <img src="https://placehold.co/350x220" alt="Pflege einer Grabstätte" />
+          <h3>Regelmäßige Grabpflege</h3>
+          <p>Unkraut entfernen, Pflanzen pflegen und die Grabstätte sauber und ordentlich halten.</p>
+        </div>
+
+        <div class="service">
+          <img src="https://placehold.co/350x220" alt="Dekoriertes Grab zu einem Gedenktag" />
+          <h3>Gedenktage und Anlässe</h3>
+          <p>Besondere Bepflanzungen und Blumenschmuck zu Allerheiligen, Geburtstagen und anderen Gedenktagen.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+      <div>
+        <img src="https://placehold.co/600x400" alt="Gärtner bei der Grabpflege" />
+      </div>
+
+      <div>
+        <h2>Pflege, die von Herzen kommt</h2>
+
+        <p>
+          Wir wissen, dass eine Grabstätte ein wichtiger Ort der Erinnerung ist. Deshalb behandeln wir jedes Grab mit
+          besonderer Aufmerksamkeit und Respekt.
+        </p>
+
+        <p>
+          Unser Ziel ist es, Angehörige zu entlasten und dafür zu sorgen, dass die Ruhestätte ihrer Liebsten stets
+          gepflegt aussieht.
+        </p>
+
+        <a href="#contact" class="button">Kontakt aufnehmen</a>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+      <h2>Unsere Arbeit</h2>
+
+      <p>Beispiele für gepflegte Grabstätten und saisonale Bepflanzungen.</p>
+
+      <div class="gallery-container">
+        <img src="https://placehold.co/400x300" alt="Grabgestaltung eins" />
+        <img src="https://placehold.co/400x300" alt="Grabgestaltung zwei" />
+        <img src="https://placehold.co/400x300" alt="Grabgestaltung drei" />
+        <img src="https://placehold.co/400x300" alt="Grabgestaltung vier" />
+        <img src="https://placehold.co/400x300" alt="Grabgestaltung fünf" />
+        <img src="https://placehold.co/400x300" alt="Grabgestaltung sechs" />
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+      <h2>Wir sind gerne für Sie da</h2>
+
+      <p>Kontaktieren Sie uns für ein unverbindliches Angebot oder ein persönliches Beratungsgespräch.</p>
+
+      <p>Telefon: 0123 / 456789</p>
+      <p>E-Mail: kontakt@example.at</p>
+
+      <a href="mailto:kontakt@example.at" class="button"> Anfrage senden </a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2026 Grabpflege - Grabpflege</p>
+
+      <p>
+        <a href="#home">Zurück nach oben</a>
+        |
+        <a href="#">Impressum</a>
+        |
+        <a href="#">Datenschutz</a>
+      </p>
+    </footer>
+  </body>
+
+  <script>
+    const menuButton = document.querySelector(".menu-toggle");
+    const nav = document.querySelector("#main-nav");
+
+    menuButton.addEventListener("click", () => {
+      const isOpen = nav.classList.toggle("open");
+
+      menuButton.setAttribute("aria-expanded", isOpen);
+      menuButton.setAttribute("aria-label", isOpen ? "Menü schließen" : "Menü öffnen");
+    });
+
+    nav.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        nav.classList.remove("open");
+        menuButton.setAttribute("aria-expanded", "false");
+        menuButton.setAttribute("aria-label", "Menü öffnen");
+      });
+    });
+  </script>
+</html>

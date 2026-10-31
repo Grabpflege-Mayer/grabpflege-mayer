@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/png" href="img/logo.png" />
+
+    <title>Über uns | Grabpflege</title>
+  </head>
+
+  <body>
+    <header id="header">
+      <a href="index.html" class="logo">
+        <img src="img/logo.png" alt="Logo" />
+        <h2>Grabpflege Mayer</h2>
+      </a>
+
+      <button class="menu-toggle" aria-label="Menü öffnen" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="main-nav">
+        <a href="index.html">Home</a>
+        <a href="services.html">Leistungen</a>
+        <a href="about.html" aria-current="page">Über uns</a>
+        <a href="#contact">Kontakt</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Intro -->
+      <section class="subpage-hero">
+        <div class="subpage-hero-content">
+          <h1>Erinnerungen verdienen einen besonderen Ort.</h1>
+          <p>Wir kümmern uns um Grabstätten mit Sorgfalt, Respekt und einem Blick für die kleinen Details.</p>
+          <a href="#contact" class="button"> Lernen Sie uns kennen </a>
+        </div>
+
+        <div class="subpage-hero-image">
+          <img
+            src="https://as1.ftcdn.net/jpg/19/50/22/06/1000_F_1950220624_bS1cDs7Ldx658VUSjkz5kpiggP27lzxp.webp"
+            alt="Ein gepflegtes Grab mit Blumen"
+          />
+        </div>
+      </section>
+
+      <!-- Über den Betrieb -->
+      <section class="about-story">
+        <div class="story-image">
+          <img
+            src="https://as1.ftcdn.net/jpg/02/63/26/40/1000_F_263264003_TLbw3x9NDfmzr9tpKO3WrLYY8A92AkyU.webp"
+            alt="Grabpflege bei der Arbeit"
+          />
+        </div>
+
+        <div class="story-content">
+          <h2>Persönlich, zuverlässig und mit viel Sorgfalt.</h2>
+          <p>
+            Eine Grabstätte ist ein Ort der Erinnerung. Wir möchten dazu beitragen, dass dieser Ort gepflegt bleibt und
+            Angehörige sich darauf verlassen können.
+          </p>
+          <p>
+            Mit unserer Arbeit übernehmen wir die regelmäßige Pflege, kümmern uns um Pflanzen und sorgen für ein
+            ordentliches Gesamtbild.
+          </p>
+          <p>Dabei gehen wir auf individuelle Wünsche ein und stimmen die Pflege auf die jeweilige Grabstätte ab.</p>
+        </div>
+      </section>
+
+      <!-- contact -->
+      <section class="contact" id="contact">
+        <h2>Wir sind gerne für Sie da</h2>
+
+        <p>Kontaktieren Sie uns für ein unverbindliches Angebot oder ein persönliches Beratungsgespräch.</p>
+
+        <p>Telefon: 0123 / 456789</p>
+        <p>E-Mail: kontakt@example.at</p>
+
+        <a href="mailto:kontakt@example.at" class="button"> Anfrage senden </a>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Grabpflege Mayer</p>
+      <p>
+        <a href="index.html">Home</a> | <a href="imprint.html">Impressum</a> |
+        <a href="privacy.html">Datenschutz</a>
+      </p>
+    </footer>
+
+    <script>
+      const menuButton = document.querySelector(".menu-toggle");
+      const nav = document.querySelector("#main-nav");
+
+      menuButton.addEventListener("click", () => {
+        const isOpen = nav.classList.toggle("open");
+        menuButton.setAttribute("aria-expanded", isOpen);
+        menuButton.setAttribute("aria-label", isOpen ? "Menü schließen" : "Menü öffnen");
+      });
+
+      nav.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          nav.classList.remove("open");
+          menuButton.setAttribute("aria-expanded", "false");
+          menuButton.setAttribute("aria-label", "Menü öffnen");
+        });
+      });
+    </script>
+  </body>
+</html>

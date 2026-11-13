@@ -297,7 +297,54 @@ footer a {
     color: white;
 }
 
-/* Tablets */
+/* Pricing Tables */
+
+.pricing-section {
+    background: var(--bg-section);
+}
+
+.pricing-wrapper {
+    margin-top: 32px;
+    overflow-x: auto;
+    border-radius: 12px;
+    background: var(--bg-light);
+    box-shadow: 0 8px 24px rgba(33, 35, 66, 0.06);
+}
+
+.pricing-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 680px;
+}
+
+.pricing-table th,
+.pricing-table td {
+    padding: 16px 20px;
+    border-bottom: 1px solid rgba(64, 87, 68, 0.18);
+    text-align: left;
+}
+
+.pricing-table th {
+    background: var(--green);
+    color: white;
+    font-weight: 600;
+}
+
+.pricing-table tbody tr:nth-child(even) {
+    background: rgba(64, 87, 68, 0.03);
+}
+
+.service-summary-list {
+    max-width: 760px;
+    margin: 24px auto 28px;
+    padding-left: 20px;
+    text-align: left;
+    list-style: disc;
+}
+
+.service-summary-list li {
+    margin-bottom: 10px;
+}
 
 @media (max-width: 900px) {
     header {

@@ -3,6 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Über Grabpflege Mayer - persönliche, zuverlässige und ruhige Betreuung von Grabstätten." />
     <link rel="stylesheet" href="style.css" />
     <link rel="icon" type="image/png" href="img/logo.png" />
 
@@ -10,17 +11,19 @@
   </head>
 
   <body>
+    <a class="skip-link" href="#main-content">Zum Inhalt springen</a>
+
     <header id="header">
-      <a href="index.html" class="logo">
-        <img src="img/logo.png" alt="Logo" />
+      <a href="index.html" class="logo" aria-label="Zur Startseite">
+        <img src="img/logo.png" alt="Grabpflege Mayer Logo" />
         <h2>Grabpflege Mayer</h2>
       </a>
 
-      <button class="menu-toggle" aria-label="Menü öffnen" aria-expanded="false" aria-controls="main-nav">
+      <button class="menu-toggle" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="main-nav">
         <span></span><span></span><span></span>
       </button>
 
-      <nav id="main-nav">
+      <nav id="main-nav" aria-label="Hauptnavigation">
         <a href="index.html">Home</a>
         <a href="services.html">Leistungen</a>
         <a href="about.html" aria-current="page">Über uns</a>
@@ -28,11 +31,11 @@
       </nav>
     </header>
 
-    <main>
+    <main id="main-content">
       <!-- Intro -->
-      <section class="subpage-hero">
+      <section class="subpage-hero" aria-labelledby="about-main-title">
         <div class="subpage-hero-content">
-          <h1>Erinnerungen verdienen einen besonderen Ort.</h1>
+          <h1 id="about-main-title">Erinnerungen verdienen einen besonderen Ort.</h1>
           <p>Wir kümmern uns um Grabstätten mit Sorgfalt, Respekt und einem Blick für die kleinen Details.</p>
           <a href="#contact" class="button"> Lernen Sie uns kennen </a>
         </div>
@@ -46,7 +49,7 @@
       </section>
 
       <!-- Über den Betrieb -->
-      <section class="about-story">
+      <section class="about-story" aria-labelledby="about-story-title">
         <div class="story-image">
           <img
             src="https://as1.ftcdn.net/jpg/02/63/26/40/1000_F_263264003_TLbw3x9NDfmzr9tpKO3WrLYY8A92AkyU.webp"
@@ -55,7 +58,7 @@
         </div>
 
         <div class="story-content">
-          <h2>Persönlich, zuverlässig und mit viel Sorgfalt.</h2>
+          <h2 id="about-story-title">Persönlich, zuverlässig und mit viel Sorgfalt.</h2>
           <p>
             Eine Grabstätte ist ein Ort der Erinnerung. Wir möchten dazu beitragen, dass dieser Ort gepflegt bleibt und
             Angehörige sich darauf verlassen können.
@@ -69,8 +72,8 @@
       </section>
 
       <!-- contact -->
-      <section class="contact" id="contact">
-        <h2>Wir sind gerne für Sie da</h2>
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Wir sind gerne für Sie da</h2>
 
         <p>Kontaktieren Sie uns für ein unverbindliches Angebot oder ein persönliches Beratungsgespräch.</p>
 
@@ -93,19 +96,21 @@
       const menuButton = document.querySelector(".menu-toggle");
       const nav = document.querySelector("#main-nav");
 
-      menuButton.addEventListener("click", () => {
-        const isOpen = nav.classList.toggle("open");
-        menuButton.setAttribute("aria-expanded", isOpen);
-        menuButton.setAttribute("aria-label", isOpen ? "Menü schließen" : "Menü öffnen");
-      });
-
-      nav.querySelectorAll("a").forEach((link) => {
-        link.addEventListener("click", () => {
-          nav.classList.remove("open");
-          menuButton.setAttribute("aria-expanded", "false");
-          menuButton.setAttribute("aria-label", "Menü öffnen");
+      if (menuButton && nav) {
+        menuButton.addEventListener("click", () => {
+          const isOpen = nav.classList.toggle("open");
+          menuButton.setAttribute("aria-expanded", String(isOpen));
+          menuButton.setAttribute("aria-label", isOpen ? "Menü schließen" : "Menü öffnen");
         });
-      });
+
+        nav.querySelectorAll("a").forEach((link) => {
+          link.addEventListener("click", () => {
+            nav.classList.remove("open");
+            menuButton.setAttribute("aria-expanded", "false");
+            menuButton.setAttribute("aria-label", "Menü öffnen");
+          });
+        });
+      }
     </script>
   </body>
 </html>

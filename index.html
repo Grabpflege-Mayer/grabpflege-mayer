@@ -3,26 +3,29 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Grabpflege Mayer – würdige und zuverlässige Grabpflege in ruhiger, persönlicher Betreuung." />
     <link rel="stylesheet" href="style.css" />
     <link rel="icon" type="image/png" href="img/logo.png">
-    <title>Grabpflege</title>
+    <title>Grabpflege Mayer</title>
   </head>
 
   <body>
+    <a class="skip-link" href="#main-content">Zum Inhalt springen</a>
+
     <!-- Navigation -->
     <header id="header">
-      <a href="#home" class="logo">
-        <img src="img/logo.png" alt="Grabpflege Logo" />
+      <a href="#home" class="logo" aria-label="Zur Startseite">
+        <img src="img/logo.png" alt="Grabpflege Mayer Logo" />
         <h2>Grabpflege Mayer</h2>
       </a>
 
-      <button class="menu-toggle" aria-label="Menü öffnen" aria-expanded="false" aria-controls="main-nav">
+      <button class="menu-toggle" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="main-nav">
         <span></span>
         <span></span>
         <span></span>
       </button>
 
-      <nav id="main-nav">
+      <nav id="main-nav" aria-label="Hauptnavigation">
         <a href="#home">Home</a>
         <a href="services.html">Leistungen</a>
         <a href="about.html">Über uns</a>
@@ -30,82 +33,105 @@
       </nav>
     </header>
 
-    <!-- Hero Section -->
-    <section class="hero" id="home">
-      <div class="hero-content">
-        <h1>Würdevolle Grabpflege für Sie</h1>
+    <main id="main-content">
+      <!-- Hero Section -->
+      <section class="hero" id="home" aria-labelledby="home-title">
+        <div class="hero-content">
+          <h1 id="home-title">Würdevolle Grabpflege für Sie</h1>
 
-        <p>Vertrauensvolle Pflege und Gestaltung von Gräbern mit Fachkenntnis, Respekt und individueller Betreuung.</p>
+          <p>Vertrauensvolle Pflege und Gestaltung von Gräbern mit Fachkenntnis, Respekt und individueller Betreuung.</p>
 
-        <a href="services.html" class="button">Unsere Leistungen</a>
-      </div>
-
-      <div class="hero-image">
-        <img src="https://as2.ftcdn.net/v2/jpg/02/77/88/57/1000_F_277885711_slmka4Haz7PgsnSCEs6V1vcoP54kNBI5.jpg" alt="Grabstätte mit Pflege und Bepflanzung" />
-      </div>
-    </section>
-
-    <!-- Services Section -->
-    <section class="services" id="services">
-      <h2>Unsere Leistungen</h2>
-
-      <p>Individuelle Pflege, saisonale Gestaltung und sichere Betreuung Ihrer Grabstelle.</p>
-
-      <div class="service-container">
-        <div class="service">
-          <img src="https://as1.ftcdn.net/v2/jpg/06/21/87/76/1000_F_621877635_PCRippicCbmSwzxqXyMbnbjKrk1g45hH.jpg" alt="Blumen auf einem Grab" />
-          <h3>Grabpflege & Pflegeabos</h3>
-          <p>Regelmäßige Säuberung, Unkrautbeseitigung und fachgerechtes Gießen je nach Grabgröße und Lage.</p>
+          <a href="services.html" class="button">Unsere Leistungen</a>
         </div>
 
-        <div class="service">
-          <img src="https://placehold.co/800x600/405744/f7f5ef?text=Grabgestaltung" alt="Placeholder für Grabgestaltung" />
-          <h3>Saisonale Bepflanzung</h3>
-          <p>Frühjahr, Sommer und Herbst: Blumen, Pflanzen und Gestaltung nach Ihren Wünschen.</p>
+        <div class="hero-image">
+          <img src="https://as2.ftcdn.net/v2/jpg/02/77/88/57/1000_F_277885711_slmka4Haz7PgsnSCEs6V1vcoP54kNBI5.jpg" alt="Grabstätte mit Pflege und Bepflanzung" />
+        </div>
+      </section>
+
+      <!-- Services Section -->
+      <section class="about" id="about" aria-labelledby="about-title">
+        <div>
+          <img src="https://as1.ftcdn.net/v2/jpg/00/64/32/40/1000_F_64324003_ESQ03tqr4bAIC8OE2EcGjmFThlIAUv4Z.jpg" alt="Grabpflege mit liebevoller Gestaltung" />
         </div>
 
-        <div class="service">
-          <img src="https://as1.ftcdn.net/jpg/19/83/26/80/1000_F_1983268076_fbzX4oIpOxgIEauhb0TTG4mXe4S9i9Fd.webp" alt="Grab mit Schmuck zu einem Gedenktag" />
-          <h3>Neuanlage & Winterdienst</h3>
-          <p>Professionelle Grab-Neuanlage, erste Aufbereitung nach einer Beisetzung und Winterfestigerung.</p>
+        <div>
+          <h2 id="about-title">Pflege mit Ruhe, Respekt und Ordnung</h2>
+
+          <p>
+            Eine Grabstätte braucht nicht nur regelmäßige Kontrolle, sondern auch die richtige Balance zwischen Pflege,
+            Gestaltung und Würde. Wir begleiten Sie dabei mit verständlicher Beratung und sorgfältiger Betreuung.
+          </p>
+
+          <p>
+            Ob bei der regelmäßigen Grabpflege, der saisonalen Bepflanzung oder einer besonderen Gedenkgestaltung:
+            Der Fokus liegt auf einer ruhigen, geordneten und liebevollen Umsetzung.
+          </p>
+
+          <a href="services.html" class="button">Mehr erfahren</a>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- About Section -->
-    <section class="about" id="about">
-      <div>
-        <img src="https://as1.ftcdn.net/v2/jpg/00/64/32/40/1000_F_64324003_ESQ03tqr4bAIC8OE2EcGjmFThlIAUv4Z.jpg" alt="Grabpflege mit liebevoller Gestaltung" />
-      </div>
+      <!-- Service Overview -->
+      <section class="service-summary" aria-label="Leistungen">
+        <div class="section-heading compact">
+          <h2>Vielseitige Betreuung für Ihre Grabstätte</h2>
+        </div>
 
-      <div>
-        <h2>Pflege, die von Herzen kommt</h2>
+        <div class="mini-service-grid">
+          <article class="mini-service">
+            <h3>Grabpflege</h3>
+            <p>Regelmäßige Pflege, saubere Gestaltung und liebevolle Betreuung für ein ruhiges und ordentliches Gesamtbild.</p>
+          </article>
 
-        <p>
-          Wir wissen, dass eine Grabstätte ein wichtiger Ort der Erinnerung ist. Deshalb behandeln wir jedes Grab mit
-          besonderer Aufmerksamkeit und Respekt.
-        </p>
+          <article class="mini-service">
+            <h3>Bepflanzung</h3>
+            <p>Saisonale Gestaltung mit passenden Pflanzen, Blumen und Materialien für eine würdige, gepflegte Anlage.</p>
+          </article>
 
-        <p>
-          Unser Ziel ist es, Angehörige zu entlasten und dafür zu sorgen, dass die Ruhestätte ihrer Liebsten stets
-          gepflegt aussieht.
-        </p>
+          <article class="mini-service">
+            <h3>Besondere Gestaltung</h3>
+            <p>Individuelle Vorschläge und liebevolle Details für die persönliche Gestaltung Ihrer Grabstelle.</p>
+          </article>
+        </div>
+      </section>
 
-        <a href="#contact" class="button">Kontakt aufnehmen</a>
-      </div>
-    </section>
+      <!-- Trust / Values -->
+      <section class="values" aria-label="Werte">
+        <div class="section-heading compact">
+          <h2>Ruhe, Ordnung und persönlicher Kontakt</h2>
+        </div>
 
-    <!-- Contact Section -->
-    <section class="contact" id="contact">
-      <h2>Wir sind gerne für Sie da</h2>
+        <div class="values-grid">
+          <div class="value-item">
+            <h3>Verlässlichkeit</h3>
+            <p>Wir kümmern uns sorgfältig und zuverlässig um die Pflege Ihrer Grabstätte.</p>
+          </div>
 
-      <p>Kontaktieren Sie uns für ein unverbindliches Angebot oder ein persönliches Beratungsgespräch.</p>
+          <div class="value-item">
+            <h3>Respekt</h3>
+            <p>Jede Grabstelle wird mit Würde, Bedacht und ruhiger Aufmerksamkeit behandelt.</p>
+          </div>
 
-      <p>Telefon: 0123 / 456789</p>
-      <p>E-Mail: kontakt@example.at</p>
+          <div class="value-item">
+            <h3>Beratung</h3>
+            <p>Sie erhalten verständliche Empfehlungen und eine persönliche Betreuung nach Ihren Wünschen.</p>
+          </div>
+        </div>
+      </section>
 
-      <a href="mailto:kontakt@example.at" class="button"> Anfrage senden </a>
-    </section>
+      <!-- Contact Section -->
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Wir sind gerne für Sie da</h2>
+
+        <p>Kontaktieren Sie uns für ein unverbindliches Angebot oder ein persönliches Beratungsgespräch.</p>
+
+        <p>Telefon: 0123 / 456789</p>
+        <p>E-Mail: kontakt@example.at</p>
+
+        <a href="mailto:kontakt@example.at" class="button"> Anfrage senden </a>
+      </section>
+    </main>
 
     <!-- Footer -->
     <footer>
@@ -125,19 +151,21 @@
     const menuButton = document.querySelector(".menu-toggle");
     const nav = document.querySelector("#main-nav");
 
-    menuButton.addEventListener("click", () => {
-      const isOpen = nav.classList.toggle("open");
+    if (menuButton && nav) {
+      menuButton.addEventListener("click", () => {
+        const isOpen = nav.classList.toggle("open");
 
-      menuButton.setAttribute("aria-expanded", isOpen);
-      menuButton.setAttribute("aria-label", isOpen ? "Menü schließen" : "Menü öffnen");
-    });
-
-    nav.querySelectorAll("a").forEach((link) => {
-      link.addEventListener("click", () => {
-        nav.classList.remove("open");
-        menuButton.setAttribute("aria-expanded", "false");
-        menuButton.setAttribute("aria-label", "Menü öffnen");
+        menuButton.setAttribute("aria-expanded", String(isOpen));
+        menuButton.setAttribute("aria-label", isOpen ? "Menü schließen" : "Menü öffnen");
       });
-    });
+
+      nav.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          nav.classList.remove("open");
+          menuButton.setAttribute("aria-expanded", "false");
+          menuButton.setAttribute("aria-label", "Menü öffnen");
+        });
+      });
+    }
   </script>
 </html>

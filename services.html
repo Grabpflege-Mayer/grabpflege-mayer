@@ -3,24 +3,27 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Leistungen der Grabpflege Mayer - professionelle Pflege, Bepflanzung und individuelle Gestaltung für Grabstätten." />
   <link rel="icon" type="image/png" href="img/logo.png">
   <link rel="stylesheet" href="style.css" />
   <title>Leistungen | Grabpflege</title>
 </head>
 
 <body>
+  <a class="skip-link" href="#main-content">Zum Inhalt springen</a>
+
   <header id="header">
-    <a href="index.html" class="logo">
-      <img src="img/logo.png" alt="Logo" />
+    <a href="index.html" class="logo" aria-label="Zur Startseite">
+      <img src="img/logo.png" alt="Grabpflege Mayer Logo" />
       <h2>Grabpflege Mayer</h2>
     </a>
 
-    <button class="menu-toggle" aria-label="Menü öffnen"
+    <button class="menu-toggle" type="button" aria-label="Menü öffnen"
       aria-expanded="false" aria-controls="main-nav">
       <span></span><span></span><span></span>
     </button>
 
-    <nav id="main-nav">
+    <nav id="main-nav" aria-label="Hauptnavigation">
       <a href="index.html">Home</a>
       <a href="services.html" aria-current="page">Leistungen</a>
       <a href="about.html">Über uns</a>
@@ -28,165 +31,199 @@
     </nav>
   </header>
 
-  <main>
-    <section class="subpage-hero services-hero">
+  <main id="main-content">
+    <section class="subpage-hero services-hero" aria-labelledby="services-title">
       <div class="subpage-hero-content">
-        <h1>Ein gepflegter Ort der Erinnerung.</h1>
+        <h1 id="services-title">Ein gepflegter Ort der Erinnerung.</h1>
         <p>
-          Von der regelmäßigen Grabpflege über saisonale Bepflanzung bis zur fachgerechten Neuanlage:
-          Wir kümmern uns um die Details mit Respekt und individueller Betreuung.
+          Von der regelmäßigen Pflege bis zur saisonalen Bepflanzung: Wir kümmern uns um die Details.
         </p>
-        <a href="#contact" class="button">
-          Pflege anfragen
+        <a href="#pricing" class="button">
+          Preise ansehen
         </a>
       </div>
 
       <div class="subpage-hero-image">
         <img
           src="https://as1.ftcdn.net/v2/jpg/10/55/68/06/1000_F_1055680632_DJbN5J7UzKTfB0TwWW6D0jMBS81Weq5L.jpg"
-          alt="Blumen und Pflanzen auf einer Grabstätte"
+          alt="Blumen und Pflanzen auf einer gepflegten Grabstätte"
         />
       </div>
     </section>
 
-    <section class="services-detail">
+    <section class="services-detail" aria-labelledby="services-detail-title">
       <div class="section-heading">
-        <h2>Pflege nach Ihren Vorstellungen</h2>
+        <h2 id="services-detail-title">Pflege nach Ihren Vorstellungen</h2>
         <p>
-          Die passende Betreuung hängt von Grabtyp, Lage und persönlicher Gestaltung ab. Wir erstellen Ihnen gerne ein individuelles Angebot.
+          Die passenden Leistungen können individuell zusammengestellt und an die jeweilige Grabstätte angepasst werden.
         </p>
       </div>
 
       <div class="service-detail-grid">
         <article class="service-detail-card">
-          <img src="https://as1.ftcdn.net/v2/jpg/03/73/91/32/1000_F_373913237_YhrBFu6bs18yDiu7LLMj0WKzDEvnz2TN.jpg" alt="Gepflegte Grabfläche" />
+          <img src="https://as1.ftcdn.net/v2/jpg/03/73/91/32/1000_F_373913237_YhrBFu6bs18yDiu7LLMj0WKzDEvnz2TN.jpg" alt="Gepflegte Grabfläche mit Blumen und Bepflanzung" />
           <div class="service-detail-content">
-            <h3>Grabgieß-Services & Betreuungs-Abos</h3>
+            <h3>Grabgieß-Services &amp; Betreuungs-Abos</h3>
             <p>
-              Ideal für die Sommermonate oder wenn Sie die Grabpflege zeitweise nicht selbst übernehmen möchten.
+              Ideal für die heißen Sommermonate oder wenn Sie die Grabpflege zeitweise nicht selbst übernehmen können.
             </p>
             <ul>
-              <li>Basis-Abo: 2× pro Monat, 84–144 €</li>
-              <li>Komfort-Abo: 4× pro Monat, 144–228 €</li>
-              <li>Fachgerechtes Gießen und Säubern der Bepflanzung</li>
+              <li>Basis-Abo: 2× pro Monat fachgerechtes Gießen und Säuberung der Bepflanzung</li>
+              <li>Preis: 84 bis 144 € je nach Grabgröße und Lage</li>
+              <li>Komfort-Abo: 4× pro Monat fachgerechtes Gießen und Säuberung der Bepflanzung</li>
+              <li>Preis: 144 bis 228 € je nach Grabgröße und Lage</li>
             </ul>
-            <a href="#contact" class="text-link">Abo anfragen &rarr;</a>
+            <a href="#contact" class="text-link">Abo anfragen</a>
           </div>
         </article>
 
         <article class="service-detail-card">
-          <img src="https://as1.ftcdn.net/v2/jpg/06/21/87/76/1000_F_621877635_PCRippicCbmSwzxqXyMbnbjKrk1g45hH.jpg" alt="Blumenbepflanzung auf einem Grab" />
+          <img src="https://as1.ftcdn.net/v2/jpg/06/21/87/76/1000_F_621877635_PCRippicCbmSwzxqXyMbnbjKrk1g45hH.jpg" alt="Blumen und Pflanzen auf einer mit Sorgfalt gepflegten Grabfläche" />
           <div class="service-detail-content">
             <h3>Standard-Grabpflege</h3>
             <p>
-              Für eine regelmäßige, saubere und würdige Pflege inklusive Unkraut-, Laub- und Rückschnittarbeiten.
+              Die Pflege umfasst das Entfernen von Unkraut und Laub sowie die fachgerechte Rückschnitt und Sauberhaltung der Bepflanzung.
             </p>
             <ul>
               <li>Halbjährliche Pflege</li>
               <li>Jährliche Pflege</li>
-              <li>Je nach Grabtyp: Deck-, Rasen-, Kies-, Blumengrab</li>
+              <li>Für Deckgrab, Rasen- und Bodendeckergrab, Kies- und Rindenmulchgrab sowie Blumengrab</li>
             </ul>
-            <a href="#pricing" class="text-link">Preise ansehen &rarr;</a>
+            <a href="#pricing" class="text-link">Preise ansehen</a>
           </div>
         </article>
 
         <article class="service-detail-card">
-          <img src="https://placehold.co/800x600/405744/f7f5ef?text=Neuanlage+Grab" alt="Placeholder für Grab-Neuanlage" />
+          <img src="https://as1.ftcdn.net/jpg/02/63/26/40/1000_F_263264003_TLbw3x9NDfmzr9tpKO3WrLYY8A92AkyU.webp" alt="Grabpflege bei der Arbeit an einer Grabstätte" />
           <div class="service-detail-content">
-            <h3>Neuanlage & erstes Service nach einer Beisetzung</h3>
+            <h3>Neuanlage &amp; erstes Service nach einer Beisetzung</h3>
             <p>
-              Einfühlsame Wiederherstellung und Gestaltung des Grabes nach einem Trauerfall oder nach dem Absinken der Erde.
+              Einfühlsame und professionelle Wiederherstellung der Grabstätte nach einem Trauerfall.
             </p>
             <ul>
-              <li>Erste Grabaufbereitung ab 216 €</li>
-              <li>Komplette Neuanlage ab 360–900 €</li>
-              <li>Eigene Wünsche zu Boden, Kies, Rasen oder Bepflanzung</li>
+              <li>Erste Grabaufbereitung nach der Beisetzung ab 216 €</li>
+              <li>Komplette Grab-Neuanlage ab 360 € für Urnengrab, ab 540 € für Einzelgrab, ab 900 € für Doppelgrab</li>
+              <li>Inklusive Bodenaustausch, Rahmenpflanzen, Bodendecker und Gestaltung nach Ihren Wünschen</li>
             </ul>
-            <a href="#contact" class="text-link">Vereinbaren &rarr;</a>
+            <a href="#contact" class="text-link">Vereinbaren</a>
           </div>
         </article>
 
         <article class="service-detail-card">
-          <img src="https://as1.ftcdn.net/jpg/19/50/22/06/1000_F_1950220624_bS1cDs7Ldx658VUSjkz5kpiggP27lzxp.webp" alt="Saisonale Grabgestaltung" />
+          <img src="https://as1.ftcdn.net/jpg/19/50/22/06/1000_F_1950220624_bS1cDs7Ldx658VUSjkz5kpiggP27lzxp.webp" alt="Saisonale Bepflanzung mit Blumen auf einem Grab" />
           <div class="service-detail-content">
-            <h3>Saisonale Bepflanzung & Winterdienst</h3>
+            <h3>Saisonale Bepflanzung &amp; Winterdienst</h3>
             <p>
-              Wir sorgen für ein würdevolles Aussehen in allen Jahreszeiten – von Blumenschmuck bis zur Winterabdeckung.
+              Wir geben dem Grab zu jeder Jahreszeit ein würdevolles Aussehen. Die jahreszeitliche Bepflanzung erfolgt nach Ihren Wünschen.
             </p>
             <ul>
-              <li>Jahreszeitliche Bepflanzung</li>
-              <li>Winterabdeckung & Gestecke</li>
-              <li>Winterfest-Paket</li>
+              <li>Im Jardinier ab 174 € für Einzelgrab, 126 € für Urnengrab, 276 € für Doppelgrab</li>
+              <li>Bei Rabatten oder in der Pflanzschale ab 336 €, 276 €, 384 €</li>
+              <li>Gesamte Grabfläche ab 636 €, 552 €, 720 €</li>
+              <li>Winterabdeckung und Winterfest Paket nach persönlicher Vereinbarung</li>
             </ul>
-            <a href="#pricing" class="text-link">Mehr erfahren &rarr;</a>
+            <a href="#pricing" class="text-link">Mehr erfahren</a>
+          </div>
+        </article>
+
+        <article class="service-detail-card">
+          <img src="https://as1.ftcdn.net/v2/jpg/00/64/32/40/1000_F_64324003_ESQ03tqr4bAIC8OE2EcGjmFThlIAUv4Z.jpg" alt="Liebevolle Grabgestaltung mit Blumen und Pflanzen" />
+          <div class="service-detail-content">
+            <h3>Gedenktag-Services &amp; personalisierter Grabschmuck</h3>
+            <p>
+              Aufmerksamkeit und Erinnerung zu besonderen Anlässen wie Geburtstagen, Todestagen oder Feiertagen.
+            </p>
+            <ul>
+              <li>Frischblumen und Kerzendesign ab 42 € pro Zustellung</li>
+              <li>Personalisierte Schieferplatten ab 54 € je nach Größe</li>
+              <li>Lieferung, Platzierung und digitales Fotobeleg inklusive</li>
+            </ul>
+            <a href="#contact" class="text-link">Anfragen</a>
+          </div>
+        </article>
+
+        <article class="service-detail-card">
+          <img src="https://as2.ftcdn.net/v2/jpg/02/77/88/57/1000_F_277885711_slmka4Haz7PgsnSCEs6V1vcoP54kNBI5.jpg" alt="Grabbereich mit sauberer Pflege und Bepflanzung" />
+          <div class="service-detail-content">
+            <h3>Zusätzliche Services</h3>
+            <p>
+              Für eine gründliche Reinigung von Moos und Flechten sorgt eine jährliche Grundreinigung des Grabsteins.
+            </p>
+            <ul>
+              <li>Einzelgrab ca. 156 €</li>
+              <li>Urnengrab ca. 126 €</li>
+              <li>Doppelgrab ca. 240 €</li>
+            </ul>
+            <a href="#contact" class="text-link">Beratung anfragen</a>
           </div>
         </article>
       </div>
     </section>
 
-    <section class="pricing-section" id="pricing">
+    <section class="pricing-section" id="pricing" aria-labelledby="pricing-title">
       <div class="section-heading">
-        <h2>Standard-Grabpflege ab Preis</h2>
+        <h2 id="pricing-title">Standard-Grabpflege</h2>
         <p>
-          Richtpreise; bei besonderen Gegebenheiten oder zusätzlichem Aufwand erstellen wir ein individuelles Angebot.
+          Halbjährlich und jährlich. Richtpreise; bei besonderen Gegebenheiten oder zusätzlichem Aufwand wird ein individuelles Angebot erstellt.
         </p>
       </div>
 
       <div class="pricing-wrapper">
-        <table class="pricing-table">
+        <table class="pricing-table" aria-label="Preisliste für Grabpflegeleistungen">
+          <caption class="sr-only">Preisliste für Standard-Grabpflege je Grabtyp.</caption>
           <thead>
             <tr>
-              <th>Grabtyp</th>
-              <th>Einzelgrab</th>
-              <th>Urnengrab</th>
-              <th>Doppelgrab</th>
+              <th scope="col">Leistung und Grabtyp</th>
+              <th scope="col">Einzelgrab</th>
+              <th scope="col">Urnengrab</th>
+              <th scope="col">Doppelgrab</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <td>Deckgrab / halbjährlich</td>
+              <td>Halbjährliche Pflege / Deckgrab</td>
               <td>180 €</td>
               <td>156 €</td>
               <td>264 €</td>
             </tr>
             <tr>
-              <td>Rasen- / Bodendeckergrab / halbjährlich</td>
+              <td>Halbjährliche Pflege / Rasen- und Bodendeckergrab</td>
               <td>228 €</td>
               <td>192 €</td>
               <td>324 €</td>
             </tr>
             <tr>
-              <td>Kies- / Rindenmulchgrab / halbjährlich</td>
+              <td>Halbjährliche Pflege / Kies- und Rindenmulchgrab</td>
               <td>240 €</td>
               <td>204 €</td>
               <td>348 €</td>
             </tr>
             <tr>
-              <td>Blumengrab / halbjährlich</td>
+              <td>Halbjährliche Pflege / Blumengrab</td>
               <td>282 €</td>
               <td>246 €</td>
               <td>420 €</td>
             </tr>
             <tr>
-              <td>Deckgrab / jährlich</td>
+              <td>Jährliche Pflege / Deckgrab</td>
               <td>336 €</td>
               <td>300 €</td>
               <td>492 €</td>
             </tr>
             <tr>
-              <td>Rasen- / Bodendeckergrab / jährlich</td>
+              <td>Jährliche Pflege / Rasen- und Bodendeckergrab</td>
               <td>432 €</td>
               <td>402 €</td>
               <td>624 €</td>
             </tr>
             <tr>
-              <td>Kies- / Rindenmulchgrab / jährlich</td>
+              <td>Jährliche Pflege / Kies- und Rindenmulchgrab</td>
               <td>420 €</td>
               <td>396 €</td>
               <td>636 €</td>
             </tr>
             <tr>
-              <td>Blumengrab / jährlich</td>
+              <td>Jährliche Pflege / Blumengrab</td>
               <td>546 €</td>
               <td>516 €</td>
               <td>816 €</td>
@@ -196,23 +233,19 @@
       </div>
     </section>
 
-    <section class="subpage-cta">
-      <h2>Jahreszeitliche Bepflanzung & Winterdienst</h2>
+    <section class="subpage-cta" aria-labelledby="cta-title">
+      <h2 id="cta-title">So viel Unterstützung, wie Sie benötigen.</h2>
       <p>
-        Für jedes Grab bieten wir passende Lösungen an – von Blumen und Bepflanzung bis zu Winterabdeckung und festlichen Gestecken.
+        Nicht jede Grabstätte benötigt dieselbe Pflege. Gemeinsam können wir besprechen, welche Arbeiten regelmäßig übernommen werden sollen und welche Gestaltung Ihnen wichtig ist.
       </p>
-      <ul class="service-summary-list">
-        <li>Im Jardinier: ab 174 € / 126 € / 276 €</li>
-        <li>Bei Rabatten oder in der Pflanzschale: ab 336 € / 276 € / 384 €</li>
-        <li>Gesamte Grabfläche: ab 636 € / 552 € / 720 €</li>
-        <li>Winterabdeckung: ab 72 € / 54 € / 108 €</li>
-        <li>Winterfest-Paket: ab 114 € / 90 € / 156 €</li>
-      </ul>
+      <p>
+        Umfang, Häufigkeit und weitere Details werden persönlich vereinbart.
+      </p>
       <a href="#contact" class="button">Unverbindlich anfragen</a>
     </section>
 
-    <section class="contact" id="contact">
-      <h2>Wir sind gerne für Sie da</h2>
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Wir sind gerne für Sie da</h2>
 
       <p>Kontaktieren Sie uns für ein unverbindliches Angebot oder ein persönliches Beratungsgespräch.</p>
 
@@ -236,22 +269,24 @@
     const menuButton = document.querySelector(".menu-toggle");
     const nav = document.querySelector("#main-nav");
 
-    menuButton.addEventListener("click", () => {
-      const isOpen = nav.classList.toggle("open");
-      menuButton.setAttribute("aria-expanded", isOpen);
-      menuButton.setAttribute(
-        "aria-label",
-        isOpen ? "Menü schließen" : "Menü öffnen"
-      );
-    });
-
-    nav.querySelectorAll("a").forEach((link) => {
-      link.addEventListener("click", () => {
-        nav.classList.remove("open");
-        menuButton.setAttribute("aria-expanded", "false");
-        menuButton.setAttribute("aria-label", "Menü öffnen");
+    if (menuButton && nav) {
+      menuButton.addEventListener("click", () => {
+        const isOpen = nav.classList.toggle("open");
+        menuButton.setAttribute("aria-expanded", String(isOpen));
+        menuButton.setAttribute(
+          "aria-label",
+          isOpen ? "Menü schließen" : "Menü öffnen"
+        );
       });
-    });
+
+      nav.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          nav.classList.remove("open");
+          menuButton.setAttribute("aria-expanded", "false");
+          menuButton.setAttribute("aria-label", "Menü öffnen");
+        });
+      });
+    }
   </script>
 </body>
 </html>

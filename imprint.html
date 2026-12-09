@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="index, follow" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/png" href="img/logo.png" />
+
+    <title>Impressum | Grabpflege Mayer</title>
+  </head>
+  <body>
+    <header id="header">
+      <a href="index.html" class="logo">
+        <img src="img/logo.png" alt="Grabpflege Mayer Logo" />
+        <h2>Grabpflege Mayer</h2>
+      </a>
+      <button class="menu-toggle" aria-label="Menü öffnen" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="main-nav">
+        <a href="index.html">Home</a>
+        <a href="services.html">Leistungen</a>
+        <a href="about.html">Über uns</a>
+        <a href="index.html#gallery">Referenzen</a>
+        <a href="index.html#contact">Kontakt</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="legal-page">
+        <h1>Impressum</h1>
+        <h2>Medieninhaber und Diensteanbieter</h2>
+        <p>
+          <strong>Firma:</strong> [Im Firmenbuch eingetragene Firma]<br />
+          <strong>Geschäftsbezeichnung:</strong> Grabpflege Mayer<br />
+          <strong>Geschäftsanschrift:</strong> [Straße, Hausnummer, PLZ, Ort, Österreich]<br />
+          <strong>Telefon:</strong> [geschäftliche Telefonnummer ergänzen]<br />
+          <strong>E-Mail:</strong> [geschäftliche E-Mail-Adresse ergänzen]
+        </p>
+
+        <h2>Gewerbe und Firmenbuch</h2>
+        <p>
+          <strong>Tätigkeit:</strong> Grabpflege<br />
+          <strong>Wirtschaftskammermitglied:</strong> WKO [Bundesland], Fachgruppe [Bezeichnung ergänzen]<br />
+          <strong>Gewerbebehörde:</strong> [zuständige Bezirkshauptmannschaft oder Magistrat ergänzen]<br />
+          <strong>Firmenbucheintragung:</strong> mit Wirkung ab 1. Jänner 2027<br />
+          <strong>Firmenbuchnummer:</strong> [Firmenbuchnummer ergänzen]<br />
+          <strong>Firmenbuchgericht:</strong> [zuständiges Gericht ergänzen]<br />
+          <strong>UID-Nummer:</strong> [nur falls vorhanden ergänzen]<br />
+          <strong>Berufsrechtliche Vorschriften:</strong>
+          <a href="https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&amp;Gesetzesnummer=10007517">
+            Gewerbeordnung 1994 (GewO)
+          </a>
+        </p>
+
+        <p><a class="text-link" href="privacy.html">Zur Datenschutzerklärung →</a></p>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2027 Grabpflege Mayer</p>
+      <p>
+        <a href="index.html">Home</a> | <a href="imprint.html" aria-current="page">Impressum</a> |
+        <a href="privacy.html">Datenschutz</a>
+      </p>
+    </footer>
+
+    <script>
+      const menuButton = document.querySelector(".menu-toggle");
+      const nav = document.querySelector("#main-nav");
+      menuButton.addEventListener("click", () => {
+        const isOpen = nav.classList.toggle("open");
+        menuButton.setAttribute("aria-expanded", String(isOpen));
+        menuButton.setAttribute("aria-label", isOpen ? "Menü schließen" : "Menü öffnen");
+      });
+      nav.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          nav.classList.remove("open");
+          menuButton.setAttribute("aria-expanded", "false");
+          menuButton.setAttribute("aria-label", "Menü öffnen");
+        });
+      });
+    </script>
+  </body>
+</html>

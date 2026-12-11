@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Disallow: /pdf/
+Disallow: /scripts/
+
+Sitemap: https://grabpflege-mayer.at/sitemap.xml

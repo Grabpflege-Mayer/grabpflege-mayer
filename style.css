@@ -350,7 +350,7 @@ footer a {
 
 .pricing-wrapper {
     margin-top: 32px;
-    overflow-x: auto;
+    overflow: hidden;
     border-radius: 12px;
     background: var(--bg-light);
     box-shadow: 0 8px 24px rgba(33, 35, 66, 0.06);
@@ -359,7 +359,18 @@ footer a {
 .pricing-table {
     width: 100%;
     border-collapse: collapse;
-    min-width: 680px;
+    table-layout: fixed;
+}
+
+.pricing-table th:first-child,
+.pricing-table td:first-child {
+    width: 40%;
+}
+
+.pricing-table th:not(:first-child),
+.pricing-table td:not(:first-child) {
+    width: 20%;
+    white-space: nowrap;
 }
 
 .pricing-table th,
@@ -377,6 +388,22 @@ footer a {
 
 .pricing-table tbody tr:nth-child(even) {
     background: rgba(64, 87, 68, 0.03);
+}
+
+.pricing-note {
+    max-width: 900px;
+    margin: 20px 0 0;
+    font-size: 0.95rem;
+}
+
+.care-information ul {
+    max-width: 760px;
+    margin: 16px 0 24px;
+    padding-left: 22px;
+}
+
+.care-information li {
+    margin-bottom: 12px;
 }
 
 .service-summary-list {
@@ -930,6 +957,28 @@ footer a {
 
     .section-heading {
         text-align: left;
+    }
+
+    .pricing-wrapper {
+        margin-top: 24px;
+    }
+
+    .pricing-table th,
+    .pricing-table td {
+        padding: 10px 6px;
+        font-size: 0.78rem;
+        line-height: 1.35;
+        overflow-wrap: anywhere;
+    }
+
+    .pricing-table th:not(:first-child),
+    .pricing-table td:not(:first-child) {
+        white-space: normal;
+        text-align: center;
+    }
+
+    .pricing-note {
+        font-size: 0.9rem;
     }
 }
 
